@@ -1,0 +1,7 @@
+.env
+credentials/
+*.pyc
+__pycache__/
+danang_hotels.csv
+raw_data.json
+hotels_raw.json
